@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class O2a {
+public class O2c {
 
     public static void main(String[] args) {
 
@@ -16,7 +16,6 @@ public class O2a {
 
                 System.out.println("Feilmelding: Ugyldig sum.");
                 i--;
-                continue;
             } else {
 
                 printKarakter(poengsum, i);

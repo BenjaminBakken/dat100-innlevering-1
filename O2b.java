@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class O2a {
+public class O2b {
 
     public static void main(String[] args) {
 

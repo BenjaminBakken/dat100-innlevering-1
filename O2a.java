@@ -12,6 +12,7 @@ public class O2a {
         if (poengsum > 100 || poengsum < 0) {
 
             System.out.println("Feilmelding: Ugyldig sum.");
+            input.close();
             return;
         }
         printKarakter(poengsum);

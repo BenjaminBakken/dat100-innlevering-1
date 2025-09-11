@@ -8,11 +8,9 @@ public class O1 {
         /* Variabler for trinnskatt:
            't' er grenseverdiene for å gå til neste trinnskatt-nivå,
            'p' er skattprosentene til tilhørende nivå gjort om til desimaltall.
-           'm' er maks skatt for tilsvarende trinn, trinn 5 har ikke maksgrense - derfor ingen m5.
            'ts' er variabler som blir brukt senere for å finne brukers trinnskatt i hvert trinn.*/
         int t1 = 217400, t2 = 306050, t3 = 697150, t4 = 942400, t5 = 1410750;
         double p1 = 0.017, p2 = 0.04, p3 = 0.137, p4 = 0.167, p5 = 0.177;
-        double m1 = (t2 - t1) / p1, m2 = (t3 - t2) / p2, m3 = (t4 - t3) / p3, m4 = (t5 - t4) / p4;
         double ts1 = 0, ts2 = 0, ts3 = 0, ts4 = 0, ts5 = 0;
 
         Scanner input = new Scanner(System.in);
